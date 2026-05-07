@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Gastro Lab — ресторан авторской кухни с меню, галереей, событиями и онлайн-заявкой.">
+  <title>Gastro Lab — контакты</title>
+  <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__plate">
+      <img src="assets/img/logo.svg" alt="">
+      <span>Gastro Lab</span>
+    </div>
+  </div>
+
+  <nav class="navbar navbar-expand-lg fixed-top glass-nav" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html" aria-label="Gastro Lab">
+        <img src="assets/img/logo.svg" width="42" height="42" alt="Логотип Gastro Lab">
+        <span>GASTRO<span class="accent">//</span>LAB</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Открыть меню">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link " href="index.html">Главная</a></li>
+          <li class="nav-item"><a class="nav-link " href="about.html">О ресторане</a></li>
+          <li class="nav-item"><a class="nav-link " href="menu.html">Меню</a></li>
+          <li class="nav-item"><a class="nav-link " href="gallery.html">Галерея</a></li>
+          <li class="nav-item"><a class="nav-link " href="events.html">События</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contact.html">Контакты</a></li>
+          <li class="nav-item ms-lg-3">
+            <button class="btn btn-sm btn-outline-warning rounded-pill" id="themeToggle" type="button" title="Переключить тему">
+              <i class="bi bi-moon-stars"></i>
+              <span>Тема</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="page-main">
+    <section class="contact-section page-contact">
+      <div class="container py-lg-5">
+        <div class="row g-4 align-items-center min-vh-100 py-5">
+          <div class="col-lg-7" data-aos="fade-right">
+            <p class="section-kicker">Контакты</p>
+            <h1 class="section-title">Забронируйте стол или задайте вопрос</h1>
+            <p class="section-text">Оставьте короткую заявку, и администратор свяжется с вами для подтверждения времени, количества гостей и деталей визита.</p>
+            <div class="contact-list">
+              <div><i class="bi bi-telephone"></i><span>8 800 555-35-35</span></div>
+              <div><i class="bi bi-envelope"></i><span>hello@gastrolab.example</span></div>
+              <div><i class="bi bi-geo-alt"></i><span>Москва, ул. Вкусная, 12</span></div>
+              <div><i class="bi bi-clock"></i><span>Ежедневно с 10:00 до 23:00</span></div>
+            </div>
+          </div>
+          <div class="col-lg-5" data-aos="fade-left">
+            <form class="contact-form glass-card" id="contactForm">
+              <h3>Бронирование</h3>
+              <p>Укажите имя и комментарий. Мы уточним детали и подтвердим заявку.</p>
+              <div class="mb-3"><label class="form-label" for="nameField">Имя</label><input class="form-control" id="nameField" placeholder="Ваше имя" required></div>
+              <div class="mb-3"><label class="form-label" for="messageField">Комментарий</label><textarea class="form-control" id="messageField" rows="3" placeholder="Дата, время, количество гостей" required></textarea></div>
+              <button class="btn btn-warning rounded-pill w-100 sound-click" type="submit">Отправить заявку</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div id="liveToast" class="toast custom-toast" role="alert" aria-live="assertive" aria-atomic="true">
+      <div class="toast-header">
+        <img src="assets/img/logo.svg" width="22" height="22" class="rounded me-2" alt="">
+        <strong class="me-auto">Gastro Lab</strong>
+        <small>сейчас</small>
+        <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Закрыть"></button>
+      </div>
+      <div class="toast-body">Заявка отправлена. Мы скоро свяжемся с вами.</div>
+    </div>
+  </div>
+
+  <footer class="footer py-4">
+    <div class="container d-flex flex-column flex-md-row justify-content-between gap-3">
+      <span>© 2026 GASTRO//LAB. Авторская кухня и гастрономические вечера.</span>
+      <span>Москва · ежедневно с 10:00 до 23:00</span>
+    </div>
+  </footer>
+
+  <audio id="hoverSound" src="assets/audio/hover.wav" preload="auto"></audio>
+  <audio id="clickSound" src="assets/audio/click.wav" preload="auto"></audio>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vanilla-tilt@1.8.1/dist/vanilla-tilt.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

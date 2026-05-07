@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Gastro Lab — ресторан авторской кухни с меню, галереей, событиями и онлайн-заявкой.">
+  <title>Gastro Lab — галерея</title>
+  <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__plate">
+      <img src="assets/img/logo.svg" alt="">
+      <span>Gastro Lab</span>
+    </div>
+  </div>
+
+  <nav class="navbar navbar-expand-lg fixed-top glass-nav" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html" aria-label="Gastro Lab">
+        <img src="assets/img/logo.svg" width="42" height="42" alt="Логотип Gastro Lab">
+        <span>GASTRO<span class="accent">//</span>LAB</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Открыть меню">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link " href="index.html">Главная</a></li>
+          <li class="nav-item"><a class="nav-link " href="about.html">О ресторане</a></li>
+          <li class="nav-item"><a class="nav-link " href="menu.html">Меню</a></li>
+          <li class="nav-item"><a class="nav-link active" href="gallery.html">Галерея</a></li>
+          <li class="nav-item"><a class="nav-link " href="events.html">События</a></li>
+          <li class="nav-item"><a class="nav-link " href="contact.html">Контакты</a></li>
+          <li class="nav-item ms-lg-3">
+            <button class="btn btn-sm btn-outline-warning rounded-pill" id="themeToggle" type="button" title="Переключить тему">
+              <i class="bi bi-moon-stars"></i>
+              <span>Тема</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="page-main">
+    <section class="page-hero" style="background-image: linear-gradient(90deg, rgba(12,8,6,.86), rgba(12,8,6,.48)), url('assets/img/table.jpg')">
+      <div class="container py-5">
+        <div class="row align-items-center min-vh-50">
+          <div class="col-lg-8" data-aos="fade-up">
+            <p class="section-kicker">Галерея</p>
+            <h1 class="section-title text-white">Интерьер, блюда и настроение Gastro Lab</h1>
+            <p class="lead text-white-75">Несколько кадров из зала, кухни и меню — чтобы заранее почувствовать атмосферу ресторана.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5 section-bg">
+      <div class="container py-lg-5">
+        <div class="gallery-grid">
+          <a class="gallery-item" href="assets/img/hero-restaurant.jpg" data-aos="zoom-in"><img src="assets/img/hero-restaurant.jpg" alt="Интерьер ресторана"><span>Зал Gastro Lab</span></a>
+          <a class="gallery-item" href="assets/img/burger-table.jpg" data-aos="zoom-in" data-aos-delay="80"><img src="assets/img/burger-table.jpg" alt="Бургеры на столе"><span>Street food</span></a>
+          <a class="gallery-item" href="assets/img/pasta.jpg" data-aos="zoom-in" data-aos-delay="160"><img src="assets/img/pasta.jpg" alt="Паста"><span>Паста</span></a>
+          <a class="gallery-item" href="assets/img/table.jpg" data-aos="zoom-in"><img src="assets/img/table.jpg" alt="Сервировка стола"><span>Сервировка</span></a>
+          <a class="gallery-item" href="assets/img/burger-close.jpg" data-aos="zoom-in" data-aos-delay="80"><img src="assets/img/burger-close.jpg" alt="Бургер крупным планом"><span>Smoky Burger</span></a>
+          <a class="gallery-item" href="assets/img/big_728089.jpg" data-aos="zoom-in" data-aos-delay="160"><img src="assets/img/big_728089.jpg" alt="Ресторан"><span>Вечерняя атмосфера</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer py-4">
+    <div class="container d-flex flex-column flex-md-row justify-content-between gap-3">
+      <span>© 2026 GASTRO//LAB. Авторская кухня и гастрономические вечера.</span>
+      <span>Москва · ежедневно с 10:00 до 23:00</span>
+    </div>
+  </footer>
+
+  <audio id="hoverSound" src="assets/audio/hover.wav" preload="auto"></audio>
+  <audio id="clickSound" src="assets/audio/click.wav" preload="auto"></audio>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vanilla-tilt@1.8.1/dist/vanilla-tilt.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
